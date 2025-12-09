@@ -1,0 +1,165 @@
+# 🌲 Orman Koruyucuları - Tüm Sorular
+
+Bu dosya oyundaki tüm soruları içermektedir.
+
+---
+
+## 📚 SEVİYE BAZLI SORULAR
+
+### 🏔️ Seviye 1: Köprülü Kanyon Ormanları (Antalya)
+
+| # | Soru | Seçenekler | Doğru Cevap | Açıklama |
+|---|------|------------|-------------|----------|
+| 1 | Köprülü Kanyon hangi ilde? | İzmir / **Antalya** / Muğla | Antalya | Köprülü Kanyon, Antalya'da Türkiye'nin en uzun kanyonudur! |
+| 2 | Cam kırıkları ormanda ne yapar? | Hiçbir şey / **Güneş ışığını odaklayıp yangın çıkarır** / Toprağı besler | Güneş ışığını odaklayıp yangın çıkarır | Cam kırıkları mercek etkisi yaparak yangın başlatabilir! |
+| 3 | Köprülü Kanyon'da hangi ağaç türü yaygın? | Kayın / **Kızılçam** / Ladin | Kızılçam | Akdeniz bölgesinde Kızılçam en yaygın ağaç türüdür. |
+| 4 | Orman yangınlarının yüzde kaçı insan kaynaklıdır? | %50 / %70 / **%90** | %90 | Yangınların %90'ı insan kaynaklıdır. Dikkatli olmalıyız! |
+| 5 | Piknik sonrası ne yapmalıyız? | Çöpleri bırakmalı / Ateşi söndürmeden gitmeli / **Tüm çöpleri toplayıp ateşi tamamen söndürmeliyiz** | Tüm çöpleri toplayıp ateşi tamamen söndürmeliyiz | Piknik sonrası tüm çöpleri topla ve ateşi tamamen söndür! |
+| 6 | Köprülü Kanyon neyle ünlü? | Kayak / **Rafting ve antik köprüler** / Deniz | Rafting ve antik köprüler | Köprülü Kanyon, rafting ve Roma dönemi köprüleriyle ünlüdür. |
+| 7 | Yangın gördüğünde ne yapmalısın? | Yaklaşıp bakmalıyım / **Hemen 112'yi aramalıyım** / Beklemeliyim | Hemen 112'yi aramalıyım | Yangın görürsen hemen 112'yi ara ve bölgeyi terk et! |
+
+---
+
+### ⛰️ Seviye 2: Geyik Dağları Ormanları (Toroslar)
+
+| # | Soru | Seçenekler | Doğru Cevap | Açıklama |
+|---|------|------------|-------------|----------|
+| 1 | Geyik Dağları hangi dağ silsilesinde? | Kaçkarlar / **Toroslar** / Kazdağları | Toroslar | Geyik Dağları, Toros Dağları'nın önemli bir parçasıdır. |
+| 2 | Toros Sediri neden önemli? | Hızlı büyür / **Endemik tür - sadece burada yetişir** / Ucuz odun verir | Endemik tür | Toros Sediri, Türkiye'ye özgü endemik bir ağaç türüdür! |
+| 3 | Yangın üçgeni nedir? | **Isı + Oksijen + Yanıcı madde** / Su + Toprak + Hava / Ağaç + Yaprak + Dal | Isı + Oksijen + Yanıcı madde | Yangın üçgeni: Isı, Oksijen ve Yanıcı madde. Birini kaldır, yangın söner! |
+| 4 | Yıldırım düşmesi yangın çıkarabilir mi? | Hayır / **Evet, doğal yangın sebebi** / Sadece şehirde | Evet, doğal yangın sebebi | Yıldırım düşmesi doğal yangın sebeplerinden biridir. |
+| 5 | Geyik Dağları'nda hangi hayvan yaşar? | Penguen / **Anadolu Parsı** / Kutup ayısı | Anadolu Parsı | Anadolu Parsı'nın son yaşam alanlarından biri Geyik Dağları'dır. |
+| 6 | Sıcak havalarda yangın riski neden artar? | İnsanlar daha çok gezer / **Bitkiler kurur ve kolay yanar** / Hayvanlar kaçar | Bitkiler kurur ve kolay yanar | Sıcakta bitkiler kurur, nem azalır ve yangın riski artar. |
+| 7 | Çoban ateşi neden tehlikeli? | Tehlikeli değil / **Kontrolsüz bırakılırsa yangın çıkarır** / Sadece koku yapar | Kontrolsüz bırakılırsa yangın çıkarır | Kontrolsüz bırakılan çoban ateşleri büyük yangınlara sebep olabilir! |
+
+---
+
+### 🔥 Seviye 3: Olimpos-Beydağları Ormanları (Antalya)
+
+| # | Soru | Seçenekler | Doğru Cevap | Açıklama |
+|---|------|------------|-------------|----------|
+| 1 | Olimpos-Beydağları neyle ünlü? | Kayak merkezi / **Yanartaş - binlerce yıldır yanan doğal alevler** / Göl | Yanartaş | Yanartaş'taki doğal gaz alevleri binlerce yıldır sönmeden yanıyor! |
+| 2 | Sigara izmariti ne kadar tehlikeli? | Hiç tehlikeli değil / **Büyük yangınlara sebep olabilir** / Sadece koku yapar | Büyük yangınlara sebep olabilir | Tek bir sigara izmariti koca bir ormanı yakabilir! |
+| 3 | Caretta caretta nedir? | Bir kuş / **Deniz kaplumbağası** / Bir çiçek | Deniz kaplumbağası | Caretta caretta deniz kaplumbağaları Olimpos sahillerinde yumurtlar. |
+| 4 | Turistik bölgelerde yangın riski neden yüksek? | Turist yok / **İnsan aktivitesi fazla - sigara, ateş, çöp** / Hava soğuk | İnsan aktivitesi fazla | Turistik bölgelerde insan aktivitesi yangın riskini artırır. |
+| 5 | Likya Semenderi nedir? | Bir balık / **Endemik bir kurbağa türü** / Bir ağaç | Endemik bir kurbağa türü | Likya Semenderi sadece bu bölgede yaşayan endemik bir türdür. |
+| 6 | Yangın sırasında kaçış yönü nasıl belirlenir? | Rastgele koşulur / **Rüzgârın tersine, dumandan uzağa** / Yangına doğru | Rüzgârın tersine, dumandan uzağa | Rüzgârın ters yönüne, dumandan uzağa kaçılmalıdır! |
+| 7 | Maki bitki örtüsü nedir? | Yüksek ağaçlar / **Akdeniz'e özgü çalılık bitki örtüsü** / Çöl bitkileri | Akdeniz'e özgü çalılık bitki örtüsü | Maki, Akdeniz iklimine özgü çalılık bitki örtüsüdür. |
+
+---
+
+### 🌿 Seviye 4: Amanos Dağları Ormanları (Hatay)
+
+| # | Soru | Seçenekler | Doğru Cevap | Açıklama |
+|---|------|------------|-------------|----------|
+| 1 | Amanos Dağları hangi ilde? | Adana / **Hatay** / Mersin | Hatay | Amanos Dağları Hatay ilindedir. |
+| 2 | Defne ağacı neyle ünlü? | Odunu / **Yaprakları baharat olarak kullanılır** / Çiçekleri | Yaprakları baharat olarak kullanılır | Defne yaprağı dünyaca ünlü bir baharattır ve Amanos'tan yayıldı! |
+| 3 | Elektrik hatları nasıl yangın çıkarır? | Çıkarmazlar / **Kıvılcım saçarak** / Işık vererek | Kıvılcım saçarak | Bakımsız elektrik hatları kıvılcım saçarak yangın çıkarabilir. |
+| 4 | Ekosistemde her canlı önemli mi? | **Evet, hepsi birbirine bağlı** / Hayır, sadece büyük hayvanlar önemli / Sadece ağaçlar önemli | Evet, hepsi birbirine bağlı | Ekosistemde her canlı birbirine bağlıdır - besin zinciri! |
+| 5 | Tarımsal yakma neden tehlikeli? | Tehlikeli değil / **Kontrolden çıkıp orman yangınına dönüşebilir** / Sadece koku yapar | Kontrolden çıkıp orman yangınına dönüşebilir | Tarımsal yakma kontrolden çıkarak büyük yangınlara sebep olabilir! |
+| 6 | Amanos hangi medeniyetlere ev sahipliği yaptı? | Sadece Osmanlı / **Hitit, Roma, Osmanlı** / Hiçbiri | Hitit, Roma, Osmanlı | Amanos, Hitit, Roma ve Osmanlı medeniyetlerine ev sahipliği yapmıştır. |
+| 7 | Ormanlar neden önemli? | Sadece güzel görünürler / **Oksijen üretir, su döngüsünü sağlar, canlılara ev olur** / Sadece odun için | Oksijen üretir, su döngüsünü sağlar, canlılara ev olur | Ormanlar oksijen üretir, iklimi düzenler ve binlerce canlıya ev olur. |
+
+---
+
+### 🏆 Seviye 5: Kazdağları Ormanları (Çanakkale-Balıkesir) - FINAL
+
+| # | Soru | Seçenekler | Doğru Cevap | Açıklama |
+|---|------|------------|-------------|----------|
+| 1 | Kazdağı Göknarı neden özel? | Her yerde yetişir / **Dünyada SADECE Kazdağları'nda yetişir** / Hızlı büyür | Dünyada SADECE Kazdağları'nda yetişir | Kazdağı Göknarı dünyada başka hiçbir yerde yetişmeyen endemik türdür! |
+| 2 | 2019 Kazdağları yangınında ne oldu? | Hiçbir şey / **Büyük tahribat - endemik türler zarar gördü** / Sadece küçük bir alan yandı | Büyük tahribat | 2019 yangını Kazdağları'nda büyük tahribata yol açtı. |
+| 3 | Kazdağları mitolojide nasıl bilinir? | Olimpos / **İda Dağı - Paris'in altın elmayı verdiği yer** / Ararat | İda Dağı | Kazdağları, mitolojide İda Dağı olarak bilinir ve Truva Savaşı'nın başladığı yerdir! |
+| 4 | Yangınla mücadelede en etkili yöntem? | Beklemek / **Koordineli müdahale ve yangın şeridi** / Sadece su sıkmak | Koordineli müdahale ve yangın şeridi | Büyük yangınlarda koordineli çalışma ve yangın şeridi çok önemli. |
+| 5 | Türkiye'nin oksijen deposu neresi? | İstanbul / **Kazdağları** / Ankara | Kazdağları | Kazdağları, yoğun ormanlarıyla Türkiye'nin oksijen deposu olarak bilinir. |
+| 6 | Yangın sonrası orman nasıl iyileşir? | Hemen iyileşir / **Yıllar sürer, fidanlar dikilmeli** / Hiç iyileşmez | Yıllar sürer, fidanlar dikilmeli | Yangın sonrası iyileşme yıllar sürer, ağaçlandırma çok önemli. |
+| 7 | Orman yangınlarını önlemek için ne yapmalıyız? | Hiçbir şey / **Dikkatli olmalı, çöp atmamalı, ihbar etmeliyiz** / Ormana gitmemeli | Dikkatli olmalı, çöp atmamalı, ihbar etmeliyiz | Dikkatli olmak, çöp atmamak ve şüpheli durumları ihbar etmek çok önemli. |
+
+---
+
+## 🎓 EĞİTİCİ SORULAR (Harita Modu)
+
+### 🔥 Kategori A: Yangın Bilgi Düzeyi
+
+| # | Soru | Seçenekler | Doğru Cevap | Açıklama |
+|---|------|------------|-------------|----------|
+| 1 | Orman yangınlarının en sık hangi sebeplerle oluştuğunu biliyor musun? | Yıldırım düşmesi / **İnsan kaynaklı (piknik, sigara, cam)** / Volkanik aktivite | İnsan kaynaklı | Yangınların %90'ından fazlası insan kaynaklıdır: piknik ateşi, sigara, cam kırıkları... |
+| 2 | İnsan kaynaklı yangınların oranı nedir? | %50 civarı / %70 civarı / **%90'dan fazla** | %90'dan fazla | Orman yangınlarının %90'dan fazlası insan kaynaklıdır! |
+| 3 | Rüzgâr yangının yayılmasını nasıl etkiler? | Yavaşlatır / **Hızlandırır ve yayar** / Hiç etkilemez | Hızlandırır ve yayar | Rüzgâr yangına oksijen taşır ve alevleri hızla yayar! |
+| 4 | Yangın sırasında dumanın yönü neden önemli? | Önemli değil / **Kaçış yönünü belirler** / Sadece görüntü için | Kaçış yönünü belirler | Duman yönü kaçış rotasını belirler - rüzgâr yönünün tersine kaçılmalı! |
+| 5 | Yangın söndürmede su dışında hangi yöntemler kullanılır? | Sadece su yeterli / **Köpük, toprak, yangın şeridi** / Bekleme | Köpük, toprak, yangın şeridi | Su, köpük, toprak örtme ve yangın şeridi açma gibi teknikler kullanılır. |
+
+---
+
+### 🚨 Kategori B: Davranış ve Farkındalık
+
+| # | Soru | Seçenekler | Doğru Cevap | Açıklama |
+|---|------|------------|-------------|----------|
+| 1 | Ormanda ateş yakmanın tehlikeli olduğunu biliyor musun? | Hayır, sorun yok / **Evet, izinsiz ateş yakmak yasak ve tehlikeli** / Sadece yağmurda tehlikeli | Evet, izinsiz ateş yakmak yasak ve tehlikeli | Ormanda izinsiz ateş yakmak hem yasak hem de çok tehlikelidir! |
+| 2 | Piknik sonrası çöp bırakmak yangına yol açabilir mi? | Hayır, çöpler zararsız / **Evet, cam ve plastik yangın çıkarabilir** / Sadece kağıt tehlikeli | Evet, cam ve plastik yangın çıkarabilir | Cam kırıkları mercek etkisi yapar, plastik kolay yanar - çöp bırakmayın! |
+| 3 | Ormanda cam bardak bırakmak neden tehlikeli? | Sadece çirkin görünür / **Güneş ışığını odaklayıp yangın çıkarabilir** / Tehlikeli değil | Güneş ışığını odaklayıp yangın çıkarabilir | Cam, güneş ışığını mercek gibi odaklayarak yangın başlatabilir! |
+| 4 | Tehlike gördüğünde ne yapmalısın? | Beklemeliyim / **Hemen 112'yi aramalıyım** / Fotoğraf çekmeliyim | Hemen 112'yi aramalıyım | Tehlike gördüğünde hemen 112'yi ara - erken ihbar hayat kurtarır! |
+| 5 | Yangın sırasında kaçış yönü nasıl belirlenir? | Rastgele koşulur / **Rüzgârın tersine, dumandan uzağa** / Yangına doğru | Rüzgârın tersine, dumandan uzağa | Rüzgârın ters yönüne, dumandan uzağa kaçılmalıdır! |
+
+---
+
+### 🌳 Kategori C: Orman Türleri ve İsimleri
+
+| # | Soru | Seçenekler | Doğru Cevap | Açıklama |
+|---|------|------------|-------------|----------|
+| 1 | Türkiye'deki önemli orman türlerini tanıyor musun? | Sadece çam var / **Kızılçam, Karaçam, Meşe, Sedir gibi çeşitler** / Orman türü yok | Kızılçam, Karaçam, Meşe, Sedir gibi çeşitler | Türkiye'de Kızılçam, Karaçam, Meşe, Sedir, Kayın gibi birçok tür var! |
+| 2 | Ormanlık alanlar iklim bölgelerine göre farklı mı? | Hayır, hepsi aynı / **Evet, her bölgenin kendine özgü ormanları var** / Sadece renkleri farklı | Evet, her bölgenin kendine özgü ormanları var | Karadeniz nemli ormanları, Akdeniz kızılçamları, İç Anadolu step bitkileri... |
+| 3 | Endemik tür ne demek? | Her yerde bulunan / **Sadece belirli bir bölgede yaşayan** / Nesli tükenmiş | Sadece belirli bir bölgede yaşayan | Endemik türler sadece belirli bir bölgede yaşar - Toros Sediri gibi! |
+| 4 | Toros Sediri nerede yetişir? | Karadeniz / **Akdeniz Bölgesi - Toroslar** / Marmara | Akdeniz Bölgesi - Toroslar | Toros Sediri, Akdeniz Bölgesi'ndeki Toros Dağları'nda yetişen endemik türdür. |
+| 5 | Ormanların flora/fauna çeşitliliğine etkisi nedir? | Etkisi yok / **Binlerce bitki ve hayvan türüne ev sahipliği yapar** / Sadece ağaçlar önemli | Binlerce bitki ve hayvan türüne ev sahipliği yapar | Ormanlar binlerce bitki, hayvan, mantar ve mikroorganizmaya ev sahipliği yapar! |
+
+---
+
+### 🌍 Kategori D: Ekosistem ve Ormanın Önemi
+
+| # | Soru | Seçenekler | Doğru Cevap | Açıklama |
+|---|------|------------|-------------|----------|
+| 1 | Ormanlar iklimi nasıl düzenler? | Düzenlemez / **Oksijen üretir, karbondioksit emer, nem sağlar** / Sadece gölge yapar | Oksijen üretir, karbondioksit emer, nem sağlar | Ormanlar oksijen üretir, CO2 emer, yağış döngüsünü düzenler! |
+| 2 | Ormanlar hayvanlar için neden önemli? | Önemli değil / **Doğal yaşam alanı ve besin kaynağı** / Sadece kuşlar için | Doğal yaşam alanı ve besin kaynağı | Ormanlar binlerce hayvan türü için yuva, besin ve koruma sağlar! |
+| 3 | Ormanlar toprak erozyonunu nasıl önler? | Önlemez / **Kökleri toprağı tutar, yapraklar yağmuru yavaşlatır** / Sadece güzel görünür | Kökleri toprağı tutar, yapraklar yağmuru yavaşlatır | Ağaç kökleri toprağı tutar, yapraklar yağmur etkisini azaltır! |
+| 4 | Bir orman yok olursa ne olur? | Hiçbir şey / **Hayvanlar yuvasız kalır, iklim bozulur, erozyon artar** / Daha çok yer olur | Hayvanlar yuvasız kalır, iklim bozulur, erozyon artar | Orman kaybı: habitat kaybı, iklim değişikliği, erozyon, sel riski... |
+| 5 | Ormanlar su döngüsünde nasıl rol oynar? | Oynamaz / **Suyu emer, buharlaştırır, yağışa dönüştürür** / Sadece su içer | Suyu emer, buharlaştırır, yağışa dönüştürür | Ormanlar suyu emer, terleme ile buharlaştırır ve yağış döngüsünü destekler! |
+
+---
+
+## 📊 ÖZET İSTATİSTİKLER
+
+| Kategori | Soru Sayısı |
+|----------|-------------|
+| Seviye 1 - Köprülü Kanyon | 7 |
+| Seviye 2 - Geyik Dağları | 7 |
+| Seviye 3 - Olimpos-Beydağları | 7 |
+| Seviye 4 - Amanos Dağları | 7 |
+| Seviye 5 - Kazdağları | 7 |
+| Kategori A - Yangın Bilgisi | 5 |
+| Kategori B - Davranış | 5 |
+| Kategori C - Orman Türleri | 5 |
+| Kategori D - Ekosistem | 5 |
+| **TOPLAM** | **55** |
+
+---
+
+## 📝 BİLGİ KARTLARI
+
+| # | Başlık | İçerik |
+|---|--------|--------|
+| 1 | İnsan Faktörü | Orman yangınlarının %90'ı insan kaynaklıdır. Küçük bir ihmal büyük felaketlere yol açabilir. |
+| 2 | Yangın Üçgeni | Yangın için 3 şey gerekli: Isı, Oksijen, Yanıcı madde. Birini kaldır, yangın söner! |
+| 3 | Cam Tehlikesi | Kırık camlar güneş ışığını mercek gibi odaklayarak yangın çıkarabilir. |
+| 4 | Yangın Şeridi | Yangın şeridi açmak, yanıcı maddeleri temizleyerek yangının yayılmasını önler. |
+| 5 | Rüzgar Etkisi | Rüzgar yangına oksijen taşır ve alevleri hızla yayar. Rüzgarlı günler çok riskli! |
+| 6 | Sigara Riski | Tek bir sigara izmariti koca bir ormanı yakabilir. Asla ormana atmayın! |
+| 7 | Elektrik Tehlikesi | Bakımsız elektrik hatları kıvılcım saçarak yangın çıkarabilir. |
+| 8 | Ekosistem | Ormandaki her canlı birbirine bağlıdır. Bir tür yok olursa denge bozulur. |
+| 9 | Ağaç Değeri | Bir ağacın yetişmesi 20-50 yıl sürer, ama yanması sadece dakikalar! |
+| 10 | 112 Acil | Duman veya yangın görürsen hemen 112'yi ara. Erken ihbar hayat kurtarır! |
+| 11 | Türkiye Ormanları | Türkiye'nin önemli ormanları: Manavgat, Kazdağları, Amanos, Kozan... |
+| 12 | Gönüllü Gücü | Gönüllüler bilinçlendirme, temizlik ve erken ihbar ile büyük fark yaratır. |
+
+---
+
+*Bu dosya Orman Koruyucuları oyunu için otomatik olarak oluşturulmuştur.*

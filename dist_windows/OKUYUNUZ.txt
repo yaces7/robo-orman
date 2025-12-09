@@ -1,0 +1,31 @@
+╔══════════════════════════════════════════════════════════════╗
+║           ORMAN KORUYUCULARI - KURULUM REHBERİ               ║
+╚══════════════════════════════════════════════════════════════╝
+
+OYUNU ÇALIŞTIRMAK İÇİN:
+-----------------------
+1. OrmanKoruyuculari.exe dosyasına çift tıklayın
+
+2. "Windows bilgisayarınızı korudu" uyarısı çıkarsa:
+   → "Daha fazla bilgi" yazısına tıklayın
+   → "Yine de çalıştır" butonuna tıklayın
+
+Bu uyarı neden çıkıyor?
+-----------------------
+Windows, tanımadığı (imzasız) uygulamalarda bu uyarıyı gösterir.
+Bu bir virüs DEĞİLDİR - sadece uygulama dijital olarak 
+imzalanmamış. Eğitim amaçlı ücretsiz bir oyundur.
+
+Kaynak kodu açıktır ve incelenebilir.
+
+KONTROLLER:
+-----------
+• WASD / Ok Tuşları : Hareket
+• E                 : NPC ile konuş / Etkileşim
+• Sol Tık           : Yangın söndür (su sık)
+• TAB               : Bilgi kartları
+• ESC               : Menü
+
+İYİ OYUNLAR! 🌲🔥🌲
+
+Türkiye ormanlarını korumak hepimizin görevi!
